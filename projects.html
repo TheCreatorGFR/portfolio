@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Matthias Ceus</title>
+  <meta name="description" content="Roblox games and an AI asset pipeline built by Matthias Ceus.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Matthias Ceus</a>
+      <div class="header-controls">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-pressed="false">Dark mode</button>
+        <button type="button" id="nav-toggle" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section aria-labelledby="proj-title">
+      <h1 id="proj-title">Projects</h1>
+      <p class="lead">Three things I've built. The images are illustrations I made to represent each project.</p>
+      <div class="grid three">
+        <article class="card project-card">
+          <img src="images/word-association.svg" width="640" height="360" alt="Illustration of two word cards, ocean and wave, linked by a dotted line on a purple background">
+          <div class="project-body">
+            <h2>Word Association</h2>
+            <ul class="tags" aria-label="Technologies"><li>Roblox</li><li>Luau</li><li>Multiplayer</li></ul>
+            <p>A multiplayer Roblox game where players take turns naming words that connect to each other. A word is accepted when enough players agree it is related. I am adding a ranked 1v1 mode, match time limits and redesigned podiums based on player feedback.</p>
+            <div class="btn-row"><a class="btn" href="https://www.roblox.com/games/130510829661580">Play on Roblox</a></div>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img src="images/bspn-fantasy-hoops.svg" width="640" height="360" alt="Illustration of a fantasy basketball roster sheet with a basketball icon on an orange background">
+          <div class="project-body">
+            <h2>BSPN Fantasy Hoops</h2>
+            <ul class="tags" aria-label="Technologies"><li>Roblox</li><li>Luau</li><li>Data</li></ul>
+            <p>A fantasy basketball app inside Roblox, modeled on the features of popular fantasy sites: drafts, trades, waivers, and categories scoring using real NBA stats, plus a small hub world. This one is still in development, so there is no public link yet.</p>
+            <div class="btn-row"><p><strong>Status:</strong> in development</p></div>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img src="images/asset-pipeline.svg" width="640" height="360" alt="Illustration of three connected boxes labeled FLUX, Blender and Roblox on a teal background">
+          <div class="project-body">
+            <h2>AI Asset Pipeline</h2>
+            <ul class="tags" aria-label="Technologies"><li>FLUX</li><li>Blender</li><li>Roblox API</li><li>Python</li></ul>
+            <p>An automated workflow that turns a text idea into a game-ready 3D model: FLUX generates a concept image, Blender builds the model, and the Roblox Open Cloud API uploads it into my game. I documented it in a published tutorial.</p>
+            <div class="btn-row"><a class="btn" href="https://dev.to/thecreatorgfr">Read on Dev.to</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 Matthias Ceus. Built with HTML, CSS and JavaScript.</p>
+    <p>Student portfolio for NJIT, Newark, New Jersey.</p>
+  </footer>
+</body>
+</html>
