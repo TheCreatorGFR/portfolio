@@ -22,7 +22,7 @@ Live site: https://TheCreatorGFR.github.io/portfolio/
 | T14 | Keyboard navigation | On each page press Tab repeatedly, use Enter on links and buttons | Focus goes in a logical order with a visible outline; skip link appears first; Enter activates links and buttons | Pass | |
 | T15 | Browser console | Open DevTools Console on every page, use the menu, theme toggle and form | No errors | Pass | |
 | T16 | Automated accessibility scan (axe-core) | Run axe-core on all five pages in light and dark mode | No violations | Pass | |
-| T17 | Lighthouse Accessibility - Home | Chrome DevTools > Lighthouse > Accessibility on the live Home page | Score 90 or higher | Pass (score 100) | |
+| T17 | Lighthouse Accessibility - Home | Chrome DevTools > Lighthouse > Accessibility on the live Home page | Score 90 or higher | Pass (score 100) | Pass (score 100, PageSpeed Insights, 2026-12-17) |
 | T18 | Lighthouse Accessibility - About | Same, About page | Score 90 or higher | Pass (score 100) | |
 | T19 | Lighthouse Accessibility - Projects | Same, Projects page | Score 90 or higher | Pass (score 100) | |
 | T20 | Lighthouse Accessibility - Skills | Same, Skills page | Score 90 or higher | Pass (score 100) | |
