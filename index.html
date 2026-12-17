@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matthias Ceus | Portfolio</title>
+  <meta name="description" content="Portfolio of Matthias Ceus, Software and Data Engineering student at NJIT.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Matthias Ceus</a>
+      <div class="header-controls">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-pressed="false">Dark mode</button>
+        <button type="button" id="nav-toggle" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="home-title">
+      <div>
+        <p class="eyebrow">Software &amp; Data Engineering student</p>
+        <h1 id="home-title">Hi, I'm Matthias Ceus.</h1>
+        <p class="lead">I study Software and Data Engineering at NJIT and I build games, tools and automated pipelines. I make Roblox games, and I wrote a published tutorial on how I automate 3D game assets with AI.</p>
+        <div class="btn-row">
+          <a class="btn" href="projects.html">See my projects</a>
+          <a class="btn btn-outline" href="contact.html">Get in touch</a>
+        </div>
+      </div>
+      <img class="hero-art" src="images/hero.svg" width="640" height="360" alt="Purple graphic with the initials MC and the name Matthias Ceus">
+    </section>
+
+    <section aria-labelledby="explore-title">
+      <h2 id="explore-title">Explore the site</h2>
+      <div class="grid three">
+        <article class="card">
+          <h3>About me</h3>
+          <p>My background, education, community work and interests.</p>
+          <a href="about.html">Read about me</a>
+        </article>
+        <article class="card">
+          <h3>Projects</h3>
+          <p>Three projects: two Roblox games and an AI asset pipeline.</p>
+          <a href="projects.html">View projects</a>
+        </article>
+        <article class="card">
+          <h3>Skills</h3>
+          <p>The languages, tools and people skills I use.</p>
+          <a href="skills.html">See my skills</a>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 Matthias Ceus. Built with HTML, CSS and JavaScript.</p>
+    <p>Student portfolio for NJIT, Newark, New Jersey.</p>
+  </footer>
+</body>
+</html>
