@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Matthias Ceus</title>
+  <meta name="description" content="Contact Matthias Ceus by email or send a message.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Matthias Ceus</a>
+      <div class="header-controls">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-pressed="false">Dark mode</button>
+        <button type="button" id="nav-toggle" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section aria-labelledby="contact-title">
+      <h1 id="contact-title">Contact</h1>
+      <p class="lead">I'd love to hear from you about projects, internships or collaboration.</p>
+      <div class="grid two">
+        <article class="card">
+          <h2>Find me online</h2>
+          <ul>
+            <li>Email: <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a></li>
+            <li>Writing: <a href="https://dev.to/thecreatorgfr">dev.to/thecreatorgfr</a></li>
+            <li>Location: New Jersey, USA</li>
+            <li>Languages: English and Haitian Creole</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2>Send a message</h2>
+          <p>This site has no server, so the form checks your message and then opens your email app to send it.</p>
+          <form id="contact-form" data-email="YOUR_EMAIL@example.com" novalidate>
+            <div class="field">
+              <label for="name">Your name</label>
+              <input type="text" id="name" name="name" autocomplete="name" aria-describedby="name-error">
+              <p class="error-msg" id="name-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="email">Your email</label>
+              <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error">
+              <p class="error-msg" id="email-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" aria-describedby="message-error"></textarea>
+              <p class="error-msg" id="message-error" aria-live="polite"></p>
+            </div>
+            <button type="submit" class="btn">Send message</button>
+            <p class="form-status" id="form-status" role="status"></p>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 Matthias Ceus. Built with HTML, CSS and JavaScript.</p>
+    <p>Student portfolio for NJIT, Newark, New Jersey.</p>
+  </footer>
+</body>
+</html>
