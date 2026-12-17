@@ -23,10 +23,10 @@ Live site: https://TheCreatorGFR.github.io/portfolio/
 | T15 | Browser console | Open DevTools Console on every page, use the menu, theme toggle and form | No errors | Pass | Pass (live site, 2026-12-17) |
 | T16 | Automated accessibility scan (axe-core) | Run axe-core on all five pages in light and dark mode | No violations | Pass | Pass (live site, 2026-12-17) |
 | T17 | Lighthouse Accessibility - Home | Chrome DevTools > Lighthouse > Accessibility on the live Home page | Score 90 or higher | Pass (score 100) | Pass (score 100, PageSpeed Insights, 2026-12-17) |
-| T18 | Lighthouse Accessibility - About | Same, About page | Score 90 or higher | Pass (score 100) | |
-| T19 | Lighthouse Accessibility - Projects | Same, Projects page | Score 90 or higher | Pass (score 100) | |
-| T20 | Lighthouse Accessibility - Skills | Same, Skills page | Score 90 or higher | Pass (score 100) | |
-| T21 | Lighthouse Accessibility - Contact | Same, Contact page | Score 90 or higher | Pass (score 100) | |
+| T18 | Lighthouse Accessibility - About | Same, About page | Score 90 or higher | Pass (score 100, PageSpeed Insights, 2026-12-17) |
+| T19 | Lighthouse Accessibility - Projects | Same, Projects page | Score 90 or higher | Pass (score 100, PageSpeed Insights, 2026-12-17) |
+| T20 | Lighthouse Accessibility - Skills | Same, Skills page | Score 90 or higher | Pass (score 100, PageSpeed Insights, 2026-12-17) |
+| T21 | Lighthouse Accessibility - Contact | Same, Contact page | Score 90 or higher | Pass (score 100, PageSpeed Insights, 2026-12-17) |
 
 ## Failed tests and re-runs
 Record any failure here with the fix and the second result.
